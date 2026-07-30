@@ -1,5 +1,5 @@
 # name of the workflow(appears in the actions tab)
-name: Hello World Workflow
+name: Hello Jazirah Workflow
 
 #Events that trigger this workflow
 on:
@@ -20,7 +20,7 @@ jobs:
     #steps to execute in this job
     steps:
       #step name
-      - name: say Jazirah
+      - name: say Hello
         run: echo "Hello Jazirah"
 
       
