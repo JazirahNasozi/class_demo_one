@@ -20,7 +20,7 @@ jobs:
     #steps to execute in this job
     steps:
       #step name
-      - name: say Hello
-        run: echo "Hello World"
+      - name: say Jazirah
+        run: echo "Hello Jazirah"
 
       
